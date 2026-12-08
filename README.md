@@ -2,6 +2,8 @@
 
 Like Instagram posts and Reels by blinking twice.
 
+**[⬇ Download Blink Like for Android (APK, 19 MB)](https://github.com/Itsharmankit/Blink-like/releases/latest/download/BlinkLike-1.0.apk)** · [All releases](https://github.com/Itsharmankit/Blink-like/releases) · [How to install](#install-the-apk)
+
 Blink Like watches your eyes with the front camera while Instagram is open. When you blink twice quickly, it double-taps the middle of the screen, which is Instagram's own "like" gesture.
 
 - Face detection runs on your phone with Google ML Kit. The app has **no internet permission**, so nothing the camera sees can leave your phone.
@@ -12,13 +14,17 @@ Blink Like watches your eyes with the front camera while Instagram is open. When
 
 ## Download
 
-**[Download the latest APK from Releases](../../releases/latest)**: `BlinkLike-1.0.apk`, about 19 MB.
+Open this page on your Android phone and tap:
 
-Works on Android 10 or newer, on any phone with a front camera (ARM phones, which is nearly all of them).
+**[⬇ Download BlinkLike-1.0.apk (19 MB)](https://github.com/Itsharmankit/Blink-like/releases/latest/download/BlinkLike-1.0.apk)**
+
+The download starts right away. You can also open the [latest release page](https://github.com/Itsharmankit/Blink-like/releases/latest) and tap **BlinkLike-1.0.apk** under **Assets**. Don't use **Code → Download ZIP** or the "Source code" files: those are the code, not the app.
+
+Works on Android 10 or newer, on any phone with a front camera (ARM phones, which is nearly all of them). It doesn't work on iPhone.
 
 ### Install the APK
 
-1. Open the downloaded `BlinkLike-1.0.apk` on your phone.
+1. Open the downloaded `BlinkLike-1.0.apk` on your phone, from the download notification or the **Downloads** folder.
 2. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. If Chrome says the file "can harm your device", or **Play Protect** shows a warning, tap **Download anyway** / **More details → Install anyway**. Android shows these warnings for every app installed from outside the Play Store. Blink Like has no internet permission and collects no data.
 4. Continue with [Set up on the phone](#set-up-on-the-phone).
