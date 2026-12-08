@@ -1,0 +1,3 @@
+<resources>
+    <string name="tap_service_description">Double-taps the post in the middle of the screen when you double-blink while Instagram is open. It checks only which app is in front and reads nothing else.</string>
+</resources>

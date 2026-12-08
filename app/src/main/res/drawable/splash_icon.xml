@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Starting animation: the eye blinks twice, then the heart pops. About 1 second. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <group
+                android:name="eye"
+                android:pivotX="54"
+                android:pivotY="54">
+                <path
+                    android:fillColor="#FFFFFF"
+                    android:pathData="M24,54 C38,30 70,30 84,54 C70,78 38,78 24,54 Z" />
+                <group
+                    android:name="heart"
+                    android:pivotX="54"
+                    android:pivotY="54">
+                    <path
+                        android:fillColor="#DD2A7B"
+                        android:pathData="M54,63 C54,63 45,57.5 45,51.5 C45,48.5 47.3,46.5 49.8,46.5 C51.6,46.5 53.2,47.5 54,49 C54.8,47.5 56.4,46.5 58.2,46.5 C60.7,46.5 63,48.5 63,51.5 C63,57.5 54,63 54,63 Z" />
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <!-- two quick blinks -->
+    <target android:name="eye">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:propertyName="scaleY" android:startOffset="150"
+                    android:duration="110" android:valueFrom="1" android:valueTo="0.08" />
+                <objectAnimator android:propertyName="scaleY"
+                    android:duration="110" android:valueFrom="0.08" android:valueTo="1" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="90"
+                    android:duration="110" android:valueFrom="1" android:valueTo="0.08" />
+                <objectAnimator android:propertyName="scaleY"
+                    android:duration="110" android:valueFrom="0.08" android:valueTo="1" />
+            </set>
+        </aapt:attr>
+    </target>
+
+    <!-- then the heart pops: liked -->
+    <target android:name="heart">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator android:startOffset="720" android:duration="140"
+                    android:interpolator="@android:interpolator/decelerate_quad">
+                    <propertyValuesHolder android:propertyName="scaleX" android:valueFrom="1" android:valueTo="1.4" />
+                    <propertyValuesHolder android:propertyName="scaleY" android:valueFrom="1" android:valueTo="1.4" />
+                </objectAnimator>
+                <objectAnimator android:duration="140"
+                    android:interpolator="@android:interpolator/accelerate_decelerate">
+                    <propertyValuesHolder android:propertyName="scaleX" android:valueFrom="1.4" android:valueTo="1" />
+                    <propertyValuesHolder android:propertyName="scaleY" android:valueFrom="1.4" android:valueTo="1" />
+                </objectAnimator>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

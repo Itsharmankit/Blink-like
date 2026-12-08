@@ -1,0 +1,19 @@
+# Machine-specific: holds the path to your Android SDK (and your username)
+local.properties
+
+# Release signing key and its passwords: never upload these
+keystore.properties
+*.jks
+*.keystore
+
+# Build output and caches
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+.DS_Store

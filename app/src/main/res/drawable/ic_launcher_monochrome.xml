@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon version (Android 13+): one colour, with the heart cut out of the eye. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M24,54 C38,30 70,30 84,54 C70,78 38,78 24,54 Z M54,63 C54,63 45,57.5 45,51.5 C45,48.5 47.3,46.5 49.8,46.5 C51.6,46.5 53.2,47.5 54,49 C54.8,47.5 56.4,46.5 58.2,46.5 C60.7,46.5 63,48.5 63,51.5 C63,57.5 54,63 54,63 Z" />
+</vector>
