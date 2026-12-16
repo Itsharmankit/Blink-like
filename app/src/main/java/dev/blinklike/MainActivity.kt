@@ -50,7 +50,7 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER_HORIZONTAL
             setPadding(dp(24), dp(72), dp(24), dp(32))
             addView(text(28f, Color.WHITE).apply { text = "Blink Like"; typeface = Typeface.DEFAULT_BOLD })
-            addView(text(15f, MUTED).apply { text = "Blink twice to like on Instagram" })
+            addView(text(15f, MUTED).apply { text = "Blink once for the next post, twice to like" })
             addView(circle, LinearLayout.LayoutParams(dp(220), dp(220)).apply {
                 topMargin = dp(56); bottomMargin = dp(24)
             })

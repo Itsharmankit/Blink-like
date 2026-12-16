@@ -39,6 +39,22 @@ class TapService : AccessibilityService() {
         )
     }
 
+    /** Swipes up to the next post or Reel, only if Instagram is the app in front. */
+    fun nextIfInstagram(): Boolean {
+        if (!isInstagramInFront()) return false
+        val metrics = resources.displayMetrics
+        val x = metrics.widthPixels / 2f
+        val path = Path().apply {
+            moveTo(x, metrics.heightPixels * 0.75f)
+            lineTo(x, metrics.heightPixels * 0.25f)
+        }
+        return dispatchGesture(
+            GestureDescription.Builder().addStroke(GestureDescription.StrokeDescription(path, 0, 200)).build(),
+            null,
+            null,
+        )
+    }
+
     companion object {
         const val INSTAGRAM = "com.instagram.android"
 

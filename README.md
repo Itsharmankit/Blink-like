@@ -8,7 +8,8 @@ Blink Like watches your eyes with the front camera while Instagram is open. When
 
 - Face detection runs on your phone with Google ML Kit. The app has **no internet permission**, so nothing the camera sees can leave your phone.
 - The camera is on **only while Instagram is in front and the screen is on**. It turns off within half a second when you leave Instagram or the screen turns off.
-- A one-eye wink or keeping your eyes closed doesn't count. Only two quick blinks within 0.8 seconds do.
+- **Blink once** to swipe to the next post or Reel. The swipe comes 0.4 seconds after the blink, once it's clear it isn't a double blink. Natural blinks count too, so pause from the notification when you want to stay on a post.
+- A one-eye wink or keeping your eyes closed doesn't count. A like needs two quick blinks within 0.4 seconds.
 - **Pause and resume from the notification** without leaving Instagram.
 - Only the biggest face in view counts, so someone looking over your shoulder can't like posts for you.
 
@@ -74,6 +75,7 @@ For each new release, raise `versionCode` (and `versionName`) in `app/build.grad
 ## Use
 
 - Open Instagram and blink twice on a post or Reel to like it.
+- Blink once to go to the next post or Reel.
 - In the app, the circle does the next thing: **OFF** → tap to turn on, **ON** → tap to stop, **Paused** → tap to resume.
 - In the notification:
   - **Pause** turns the camera off without leaving Instagram. The app shows "Paused" until you resume. If you swiped the notification away, open Blink Like and tap the circle to resume.

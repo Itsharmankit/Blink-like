@@ -26,7 +26,7 @@ import com.google.mlkit.vision.face.FaceDetection
 import com.google.mlkit.vision.face.FaceDetectorOptions
 import java.util.concurrent.Executors
 
-/** Foreground service: watches the front camera on-device and likes the post on a double blink. */
+/** Foreground service: watches the front camera on-device; a double blink likes the post, a single blink goes to the next one. */
 class BlinkService : LifecycleService() {
 
     private val detector = FaceDetection.getClient(
@@ -128,8 +128,10 @@ class BlinkService : LifecycleService() {
                     return@addOnSuccessListener
                 }
                 // max(): both eyes must close, so a one-eye wink doesn't count
-                if (blinks.update(maxOf(left, right), SystemClock.uptimeMillis())) {
-                    TapService.instance?.likeIfInstagram()
+                when (blinks.update(maxOf(left, right), SystemClock.uptimeMillis())) {
+                    BlinkCounter.Event.DOUBLE -> TapService.instance?.likeIfInstagram()
+                    BlinkCounter.Event.SINGLE -> TapService.instance?.nextIfInstagram()
+                    null -> Unit
                 }
             }
             .addOnCompleteListener { frame.close() }
